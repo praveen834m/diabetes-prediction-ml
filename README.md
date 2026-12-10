@@ -69,10 +69,9 @@ Applications
 
 Author
 
-Subhash
+Praveen
 
-B.Tech – Computer Science and Engineering (Data Science)
-
+BBA
 ---
 
 This project is developed for educational purposes using Machine Learning.
